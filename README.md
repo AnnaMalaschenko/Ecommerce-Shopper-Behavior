@@ -1,10 +1,6 @@
-## Overview
-Perform in-depth exploratory data analysis on ~12,000 completed e-commerce browsing sessions and 18 variables/ characteristics.
-Clean and pre-process the data, engineering new features, dropping irrelevant columns, and transforming data for modeling.
-Use unsupervised and supervised machine learning models to better understand the underlying patterns in the data. See the final report under results/reports for a detailed breakdown of the findings.
+## Project Summary
+Why do some visitors to an online store buy something while most leave empty-handed? In this dataset, only about 1 in 6 visits ended in a purchase. This project studies about 12,000 browsing sessions to find out what sets the buyers apart. First I sorted the sessions into four natural groups of shoppers. The most common group (62% of visits) browses briefly and buys only 4% of the time, while a smaller group (17%) buys 61% of the time. Then I built a model to measure which factors are most tied to buying. Visits to pages with a history of generating sales, and visits where the shopper didn't leave quickly, were the strongest signs of a purchase. The month mattered too: November visits had about double the odds of a purchase, while May visits had less than a third. Certain traffic sources also stood out as worth investigating for marketing. The goal is to understand what drives purchases, not to predict a single shopper's behavior in the moment. The findings are patterns, not proof of cause, and they come from one public dataset.
 
-This analysis is not for predicting purchase intent mid-session.
-The goal is to identify what *drives* purchase intent, by creating a logistic regression model and evaluating its coefficients to identify key purchase drivers.
 
 ## Repo Structure
 data/ - Raw and processed datasets
@@ -48,3 +44,6 @@ Lastly, the VIF value for ExitRates was high, but I did not inspect the correlat
 
 ## Citation
 Sakar, C. & Kastro, Y. (2018). Online Shoppers Purchasing Intention Dataset [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5F88Q.
+
+## AI Use Disclosure
+Claude was used to draft the Project Summary in this file.
